@@ -1,4 +1,5 @@
 git+https://github.com/dougmet/yamlmd
 git+https://github.com/open-sdg/sdg-build@2.4.0
-frictionless==4.40.8
+frictionless==4.40.11
+petl==1.8.1
 pydantic==1.*
